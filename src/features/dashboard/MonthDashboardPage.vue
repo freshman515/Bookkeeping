@@ -453,10 +453,6 @@ function exportReport(): void {
   <div class="dashboard-page">
     <section class="dashboard-overview">
       <header class="dashboard-hero">
-        <div>
-          <h1>财务看板 <span>✦</span></h1>
-          <p>全面掌握财务状况，智能分析助力决策</p>
-        </div>
         <div class="hero-actions">
           <button class="primary-action" type="button" @click="goTo('home')"><Plus :size="18" aria-hidden="true" />快速记账</button>
           <button type="button" @click="goTo('settings')"><Settings :size="18" aria-hidden="true" />设置预算</button>
@@ -779,7 +775,7 @@ function exportReport(): void {
   display: grid;
   height: 100%;
   grid-template-rows: minmax(174px, 0.78fr) minmax(220px, 1.04fr) minmax(230px, 0.98fr) minmax(66px, 0.24fr);
-  gap: 9px;
+  gap: 0;
   min-height: 0;
   overflow: hidden;
 }
@@ -790,18 +786,19 @@ function exportReport(): void {
   min-height: 0;
   overflow: hidden;
   gap: 8px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--surface);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
   padding: clamp(9px, 1.2vh, 12px);
-  box-shadow: var(--shadow-sm);
+  box-shadow: none;
 }
 
 .dashboard-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
+  justify-items: end;
   gap: 10px;
   min-height: 0;
 }
@@ -872,10 +869,15 @@ function exportReport(): void {
 .metric-card,
 .dash-card,
 .week-strip {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
-  box-shadow: var(--shadow-sm);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.dashboard-grid > .dash-card + .dash-card,
+.week-strip article + article {
+  border-left: 1px solid var(--line);
 }
 
 .metric-card {
@@ -886,6 +888,8 @@ function exportReport(): void {
   gap: 5px;
   min-height: 0;
   align-content: start;
+  border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 10px 42px 10px 13px;
   box-shadow: none;
 }
@@ -1042,16 +1046,18 @@ function exportReport(): void {
 .dashboard-grid {
   display: grid;
   min-height: 0;
-  gap: 8px;
+  gap: 0;
 }
 
 .dashboard-grid.top {
   grid-template-columns: minmax(0, 1.35fr) minmax(330px, 0.95fr) minmax(285px, 0.74fr);
+  border-bottom: 1px solid var(--line);
 }
 
 .dashboard-grid.bottom {
   align-items: stretch;
   grid-template-columns: minmax(0, 1.05fr) minmax(310px, 0.78fr) minmax(320px, 0.82fr);
+  border-bottom: 1px solid var(--line);
 }
 
 .dash-card {
@@ -1559,7 +1565,7 @@ function exportReport(): void {
   display: grid;
   grid-template-columns: 230px minmax(0, 1fr);
   align-items: center;
-  gap: 10px;
+  gap: 0;
   overflow: hidden;
   padding: 6px 10px;
 }
@@ -1572,7 +1578,7 @@ function exportReport(): void {
   .dashboard-overview,
   .dashboard-grid,
   .week-strip {
-    gap: 12px;
+    gap: 0;
   }
 
   .dash-card,
@@ -1592,7 +1598,7 @@ function exportReport(): void {
 
 :global(html[data-app-mode='desktop']) .dashboard-page {
   grid-template-rows: minmax(194px, 0.7fr) minmax(300px, 1.2fr) minmax(292px, 1.08fr) minmax(78px, 0.24fr);
-  gap: 10px;
+  gap: 0;
 }
 
 :global(html[data-app-mode='desktop']) .dashboard-overview {
@@ -1619,7 +1625,7 @@ function exportReport(): void {
 }
 
 :global(html[data-app-mode='desktop']) .dashboard-grid {
-  gap: 10px;
+  gap: 0;
 }
 
 :global(html[data-app-mode='desktop']) .dashboard-grid.top {
@@ -1631,7 +1637,6 @@ function exportReport(): void {
 }
 
 :global(html[data-app-mode='desktop']) .dash-card {
-  border-radius: 15px;
   padding: 13px;
 }
 
@@ -1664,14 +1669,14 @@ function exportReport(): void {
 .week-strip > div {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  gap: 0;
   min-width: 0;
 }
 
 .week-strip article {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: linear-gradient(180deg, var(--surface) 0%, var(--surface-soft) 100%);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   padding: 7px 11px;
   min-width: 0;
 }
