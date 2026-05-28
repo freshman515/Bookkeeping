@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Microsoft YaHei", sans-serif;
+  --app-bg: #f7f9fd;
+  --bg: #f7f9fd;
+  --bg-elevated: #ffffff;
+  --bg-muted: #f8fbff;
+  --surface: #ffffff;
+  --surface-soft: #f8fbff;
+  --surface-strong: #eef4ff;
+  --text: #172033;
+  --text-secondary: #4f5b72;
+  --text-muted: #8a93a6;
+  --text-soft: #aab2c3;
+  --line: #e5ebf5;
+  --line-soft: #eef2f8;
+  --line-strong: #d7dfef;
+  --primary: #2f6bff;
+  --primary-strong: #2458df;
+  --primary-soft: #dfe8ff;
+  --primary-tint: #eef4ff;
+  --success: #18b982;
+  --success-soft: #dff8ee;
+  --warning: #ff8a1f;
+  --warning-soft: #fff2df;
+  --danger: #ff4d5e;
+  --danger-soft: #ffe8eb;
+  --info: #2f6bff;
+  --info-soft: #e9f0ff;
+  --purple: #8b5cf6;
+  --purple-soft: #f0eaff;
+  --cyan: #23c7b7;
+  --cyan-soft: #e0f8f5;
+  --pink: #f35b9d;
+  --pink-soft: #ffe8f2;
+  --radius-xs: 4px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --shadow-xs: 0 1px 2px rgba(29, 45, 80, 0.04);
+  --shadow-sm: 0 8px 24px rgba(29, 45, 80, 0.06);
+  --shadow-md: 0 18px 48px rgba(29, 45, 80, 0.12);
+  --focus-ring: 0 0 0 4px rgba(47, 107, 255, 0.14);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --app-bg: #0f1724;
+  --bg: #0f1724;
+  --bg-elevated: #172033;
+  --bg-muted: #121a29;
+  --surface: #172033;
+  --surface-soft: #202a3d;
+  --surface-strong: #27334a;
+  --text: #f5f7fb;
+  --text-secondary: #cad3e2;
+  --text-muted: #91a0b8;
+  --text-soft: #6f7d92;
+  --line: #2c3850;
+  --line-soft: #233047;
+  --line-strong: #3a4861;
+  --primary: #79a7ff;
+  --primary-strong: #98bbff;
+  --primary-soft: rgba(121, 167, 255, 0.18);
+  --primary-tint: rgba(121, 167, 255, 0.12);
+  --success: #5ee0a5;
+  --success-soft: rgba(94, 224, 165, 0.16);
+  --warning: #ffb45f;
+  --warning-soft: rgba(255, 180, 95, 0.16);
+  --danger: #ff7a87;
+  --danger-soft: rgba(255, 122, 135, 0.16);
+  --info: #79a7ff;
+  --info-soft: rgba(121, 167, 255, 0.16);
+  --purple: #b99cff;
+  --purple-soft: rgba(185, 156, 255, 0.16);
+  --cyan: #5ee6d9;
+  --cyan-soft: rgba(94, 230, 217, 0.14);
+  --pink: #ff8cc5;
+  --pink-soft: rgba(255, 140, 197, 0.16);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.18);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 18px 48px rgba(0, 0, 0, 0.36);
+  --focus-ring: 0 0 0 4px rgba(121, 167, 255, 0.22);
+}

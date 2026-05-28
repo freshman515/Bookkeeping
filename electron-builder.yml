@@ -1,0 +1,36 @@
+appId: local.bookkeeping
+productName: 简记账
+copyright: Copyright © 2026
+
+directories:
+  output: release
+
+files:
+  - "out/**/*"
+  - "package.json"
+  - "node_modules/**/*"
+  - "!node_modules/**/README.md"
+  - "!node_modules/**/CHANGELOG.md"
+  - "!node_modules/**/LICENSE*"
+  - "!node_modules/**/*.md"
+  - "!node_modules/**/*.ts"
+  - "!node_modules/**/*.map"
+
+asar: true
+compression: maximum
+artifactName: "Jianjizhang-Setup-${version}.${ext}"
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+
+publish:
+  - provider: github
+    owner: freshman515
+    repo: Bookkeeping
