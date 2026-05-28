@@ -870,11 +870,11 @@ function handlePageInput(event: Event): void {
 .transactions-shell {
   min-height: 0;
   overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--surface);
-  padding: 8px;
-  box-shadow: var(--shadow-sm);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
 }
 
 .details-workspace {
@@ -882,7 +882,7 @@ function handlePageInput(event: Event): void {
   grid-template-columns: minmax(0, 1fr) 300px;
   height: 100%;
   min-height: 0;
-  gap: 8px;
+  gap: 0;
   align-items: stretch;
 }
 
@@ -895,7 +895,7 @@ function handlePageInput(event: Event): void {
   min-height: 0;
   grid-template-rows: auto auto minmax(0, 1fr);
   overflow: hidden;
-  gap: 8px;
+  gap: 0;
 }
 
 .page-intro {
@@ -903,7 +903,8 @@ function handlePageInput(event: Event): void {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 2px 2px 0;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 10px 9px;
 }
 
 .page-intro h1 {
@@ -950,12 +951,13 @@ function handlePageInput(event: Event): void {
 .filter-panel,
 .records-panel,
 .detail-panel {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--surface);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 
 .filter-panel {
+  border-bottom: 1px solid var(--line);
   padding: 10px;
 }
 
@@ -1517,6 +1519,7 @@ function handlePageInput(event: Event): void {
 }
 
 .detail-panel {
+  border-left: 1px solid var(--line);
   overflow: hidden;
 }
 

@@ -28,16 +28,20 @@ const emit = defineEmits<{
 <style scoped>
 .drawer-backdrop {
   position: fixed;
-  inset: 0;
+  inset: 40px 0 0;
   z-index: 65;
   display: flex;
+  height: calc(100dvh - 40px);
   justify-content: flex-end;
   background: rgba(15, 23, 42, 0.22);
 }
 
 .drawer {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
   width: min(520px, 100%);
-  min-height: 100%;
+  height: 100%;
+  min-height: 0;
   border-left: 1px solid var(--line);
   background: var(--surface);
   box-shadow: var(--shadow-md);
@@ -71,6 +75,8 @@ const emit = defineEmits<{
 }
 
 .drawer-body {
+  min-height: 0;
+  overflow: auto;
   padding: 18px;
 }
 </style>
